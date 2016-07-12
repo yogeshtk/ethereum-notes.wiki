@@ -7,25 +7,25 @@
 **creating Peer1**
 
 
-````--peer1
-geth --fast --identity "yogeshs_node_peer1" --port 30304 --cache 512 --ipcpath ~/Library/Ethereum/geth_peer1.ipc --networkid 987654321 --datadir ~/.ethereum_private_peer1  console````
+````geth --fast --identity "yogeshs_node_peer1" --port 30304 --cache 512 --ipcpath ~/Library/Ethereum/geth_peer1.ipc --networkid 987654321 --datadir ~/.ethereum_private_peer1  console ````
 
 Creating an account
 
-````> personal.newAccount("yogesh")````
-````"0x392a4094d3751edb7a210d4ba41df483a55aaff0"````
+````> personal.newAccount("yogesh")
+
+    "0x392a4094d3751edb7a210d4ba41df483a55aaff0" ````
 
 
 Listing accounts
 
 ````> web3.eth.accounts
 
-["0x392a4094d3751edb7a210d4ba41df483a55aaff0"]````
+    ["0x392a4094d3751edb7a210d4ba41df483a55aaff0"]````
 
 
 get node info
 
-````> admin.nodeInfo
+```` > admin.nodeInfo
 {
   enode: "enode://10f80c4a93aa576bf0fbcb103291a5398b91dd7fadcc9919fb1133ba94b16a973c5dc1e6267d91d802bb3f3d9b14a21c13b9030b6b7f1f7ddd0158e65d05a125@0.0.0.0:30303",
   id: "10f80c4a93aa576bf0fbcb103291a5398b91dd7fadcc9919fb1133ba94b16a973c5dc1e6267d91d802bb3f3d9b14a21c13b9030b6b7f1f7ddd0158e65d05a125",
@@ -45,7 +45,7 @@ get node info
     }
   }
 }
->````
+> ````
 
 
 creating peer1
