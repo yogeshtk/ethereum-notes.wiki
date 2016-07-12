@@ -13,6 +13,9 @@ geth --fast --identity "yogeshs_node_peer1" --port 30304 --cache 512 --ipcpath ~
 ````> personal.newAccount("yogesh")````
 ````"0x392a4094d3751edb7a210d4ba41df483a55aaff0"````
 
+
+***
+
 > web3.eth.accounts
 ["0x392a4094d3751edb7a210d4ba41df483a55aaff0"]
 > admin.nodeInfo
