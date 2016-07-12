@@ -2,7 +2,7 @@
 
 **Creating the geneis**
 
-````geth --fast --identity "yogeshs_node" --cache 512 --ipcpath ~/Library/Ethereum/geth.ipc --networkid 987654321 --datadir ~/.ethereum_private  console ````
+````geth --fast --identity "yogeshs_node" --bootnodes enode://2aa5fc4265907e9c08bd2e5e8b2108124afa4e70f7ff817254c5ae01b8ae314548528ac940dd21bc0d2270ec61a197963f84230f7dfa2f1e170281f19113f263@86.4.117.141:30304,enode://10f80c4a93aa576bf0fbcb103291a5398b91dd7fadcc9919fb1133ba94b16a973c5dc1e6267d91d802bb3f3d9b14a21c13b9030b6b7f1f7ddd0158e65d05a125@86.4.117.141:30303 --cache 512 --ipcpath ~/Library/Ethereum/geth.ipc --networkid 987654321 --datadir ~/.ethereum_private  console ````
 
 **creating Peer1**
 
