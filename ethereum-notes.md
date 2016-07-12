@@ -1,10 +1,13 @@
 
 
---gensis
+**Creating the geneis**
 
 ````geth --fast --identity "yogeshs_node" --cache 512 --ipcpath ~/Library/Ethereum/geth.ipc --networkid 987654321 --datadir ~/.ethereum_private  console ````
 
+**creating Peer1**
 
+````--peer1
+geth --fast --identity "yogeshs_node_peer1" --port 30304 --cache 512 --ipcpath ~/Library/Ethereum/geth_peer1.ipc --networkid 987654321 --datadir ~/.ethereum_private_peer1  console````
 
 
 ````> personal.newAccount("yogesh")````
